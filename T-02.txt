@@ -1,0 +1,11 @@
+Serial: T-02
+
+User Story:
+As a bank customer,
+I want to transfer funds to another account using the recipient's account number,
+So that I can send money digitally without visiting a branch.
+
+Acceptance Criteria:
+- System validates that the sender has sufficient account balance before processing.
+- System verifies the recipient account number exists.
+- Both sender and receiver transaction histories are updated immediately upon transfer.
