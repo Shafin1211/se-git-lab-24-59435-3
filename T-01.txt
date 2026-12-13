@@ -1,0 +1,9 @@
+Serial: T-01
+
+User Story:
+As a customer, I want to create a bank account online so that I can become a registered bank user
+
+Acceptance Criteria:
+- Valid credentials redirect the user to their respective panel (Admin, Manager, Executive, or Customer).
+- Invalid credentials display a clear error message without revealing sensitive details.
+- Password field masks characters by default.
