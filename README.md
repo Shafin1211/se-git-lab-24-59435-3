@@ -1,4 +1,4 @@
 # Bank Management System (BMS)
 
--**Group No:** 06
+**Group No:** 06
 - **Section:** L
